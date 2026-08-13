@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="logo">📊</div>
+    <h1 class="title">Grade Calculator</h1>
+    <p class="subtitle">Enter your marks (0-100) to calculate your grade</p>
+
+    <!-- --------Grade Display----------- -->
+     <div id="gradeDisplay">-</div>
+
+    <!-- ---------Message Display----------- -->
+     <div id="messageDisplay">Enter your marks to get started</div>
+
+     <!-- ----------Input Section------------ -->
+      <div class="input-section">
+        <input type="number" id="marksInput" placeholder="Enter marks (0-100)" min="0" max="100">
+      </div>
+
+      <!-- ----------Button Section---------- -->
+       <div class="button-section">
+        <button class="btn-calculate" onclick="calculateGrade()">
+          🧮 Calculate Grade
+        </button>
+        <button class="btn-clear" onclick="clearAll()">
+          🗑️ Clear All
+        </button>
+       </div>
+
+  </div>
+
+  
+
+  <script src="main.js"></script>
+</body>
+</html>
